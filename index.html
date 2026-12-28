@@ -16,6 +16,7 @@ p{margin:0}img{display:block;max-width:100%}.pl{border:1px solid var(--line);bac
 button,input{font:500 18px "Alegreya",Georgia,serif;color:inherit}button{cursor:pointer;min-height:46px}
 :focus-visible{outline:3px solid var(--red);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.films{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(520px,100%),1fr));gap:54px 56px;margin-top:34px}.films figure{margin:0}.films video{width:100%;aspect-ratio:16/9;background:#1a0f08;border:10px solid #fbf6ea;box-shadow:0 10px 30px #2a180a4d;display:block}.films h3{font-size:31px;margin-top:18px}.films b{color:var(--red);font-size:20px}.films p{margin:8px 0 0}
 </style></head><body>
 
 <style>
@@ -140,7 +141,7 @@ main{position:relative}
 #per{width:min(860px,95vw)}#per .in{padding:30px clamp(18px,4vw,44px) 10px}#per .pp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:22px 40px}#per p{padding:0;margin-top:6px}#per h2{font-size:clamp(33px,4.4vw,46px)}#per .pp b{color:var(--red)}#per h3{font-size:29px;margin:28px 0 6px}#per .ln2{color:var(--soft);margin-top:20px}#per .pc{display:flex;flex-wrap:wrap;gap:18px;margin:22px 0 6px}#per .pc button{margin:0;border:0;background:#fbf6ea;padding:8px;box-shadow:0 6px 18px #2a180a4d}#per .pc img{height:170px;width:auto}#per .bt{position:sticky;bottom:0;background:var(--paper);padding:14px 0 14px;display:flex;flex-wrap:wrap;gap:12px;border-top:1px solid var(--line);margin-top:20px}#per .bt button,#dlg .bt button{margin:0}
 #dlg{overflow:auto}#dlg img.big{max-height:none;max-width:none;width:max(180vw,1500px);margin:0}#dlg .bt{display:flex;gap:10px;padding:0 20px 18px;flex-wrap:wrap;position:sticky;left:0;bottom:0;background:var(--paper);padding-top:12px;width:min(100%,95vw)}#dlg .bt button{border:0;background:none;padding:8px 0;margin:0 22px 0 0;min-height:48px;font:400 23px/1 "IM Fell DW Pica",Georgia,serif;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}#dlg .bt #dx{margin-left:auto;margin-right:0}#dlg .bt button:hover{color:var(--red)}dialog p{font-size:23px}
 </style>
-<header id="site"><a class="hm" href="#home"><img src="obj/tree.png" alt="">The Newman Family</a><button class="pl" id="mb" aria-expanded="false">Menu</button><nav id="rooms"><a href="#home">Home</a><a href="#tree">Family tree</a><a href="#album">Photographs</a><a href="#papers">Records</a><a href="#fun">Fun facts</a><a href="#roads">Map</a><a href="#know">How we know</a><button class="pl red" id="ws">Watch the story</button></nav></header>
+<header id="site"><a class="hm" href="#home"><img src="obj/tree.png" alt="">The Newman Family</a><button class="pl" id="mb" aria-expanded="false">Menu</button><nav id="rooms"><a href="#home">Home</a><a href="#tree">Family tree</a><a href="#album">Photographs</a><a href="#films">Films</a><a href="#papers">Records</a><a href="#fun">Fun facts</a><a href="#roads">Map</a><a href="#know">How we know</a><button class="pl red" id="ws">Watch the story</button></nav></header>
 <main><section id="hero"><div class="mast"><div><img src="obj/tree.png" alt=""><span>The Newman Family</span></div></div>
 <div class="desk"><div class="side">
 <a class="ob" href="#album" style="left:4%;top:0;--w:230px;--d:.15s"><div class="stack"><img src="img/boys.jpg" alt=""><img src="img/four.jpg" alt=""><img src="img/frankviola.jpg" alt=""></div><span>Photo<wbr>graphs</span></a>
@@ -161,6 +162,10 @@ main{position:relative}
 .rm p{align-self:center;font-size:25px;line-height:1.25;padding:10px 16px 4px 0}@media(max-width:700px){.rm{grid-template-columns:minmax(0,1fr)}.rm output{padding:10px 12px 0;font-size:50px}.rm p{padding:2px 12px 6px;min-height:4em;font-size:23px;align-self:start}}
 .ctl{display:flex;gap:16px;align-items:center;margin-top:18px}.ctl input{flex:1;height:46px;-webkit-appearance:none;appearance:none;background:linear-gradient(var(--red),var(--red)) 0 50%/var(--v,0%) 2px no-repeat,linear-gradient(var(--line),var(--line)) 0 50%/100% 1px no-repeat}.ctl input::-webkit-slider-runnable-track{background:none}.ctl input::-webkit-slider-thumb{-webkit-appearance:none;width:19px;height:19px;transform:rotate(45deg);background:#c69a4c;box-shadow:inset 0 0 0 1.5px #7a5a22,0 2px 5px #2a180a66;border:0}.ctl input::-moz-range-thumb{width:19px;height:19px;border-radius:0;transform:rotate(45deg);background:#c69a4c;border:1.5px solid #7a5a22}
 </style>
+<section class="sec" id="films"><div class="wrap"><h2>The films</h2><p class="sub">Short documentary films about the family, made from the photographs and records in this book, with old Navy film and maps. Press the triangle to play. More are on the way.</p><div class="films">
+<figure><video controls preload="none" playsinline poster="film/joe.jpg" src="film/joe.mp4"></video><figcaption><h3>Joe Newman in the Navy</h3><b>1942 to 1946</b><p>From Payne Street in Louisville to the Armed Guard, the U.S.S. Barataria and Lingayen Gulf. About three minutes.</p></figcaption></figure>
+<figure><video controls preload="none" playsinline poster="film/dorothy.jpg" src="film/dorothy.mp4"></video><figcaption><h3>Dorothy Stettenbenz Newman</h3><b>1930 to 1999</b><p>The girl the family called Sissy: Louisville, Mellwood Avenue, five children and La Grange. About three minutes.</p></figcaption></figure>
+</div><p class="sub" style="margin-top:34px"><i>Pictures marked “Imagined scene” in the films were made with AI. The photographs, records and old films are real.</i></p></div></section>
 <section class="sec" id="roads"><div class="wrap"><h2>All roads lead to Louisville</h2><p class="sub">Press Play and watch 180 years of journeys arrive, or drag the slider yourself. The lines join the places in the records. The exact paths are our guess.</p>
 <div class="rm"><canvas id="rmap"></canvas><output id="ry">1770</output><p id="rt" aria-live="polite"></p></div><div class="ctl"><button id="rp">Play</button><input id="rs" type="range" min="1770" max="1951" value="1770" aria-label="Year"></div></div></section>
 
@@ -547,7 +552,7 @@ const K=[[0,'Your nieces and nephews',[['Your brother Boog and Nancy','Amanda, J
 $('kin').innerHTML=K.map(([c,h,l])=>`<div style="--c:${col[c]}"><h3>${h}</h3>${l.map(([a,b])=>`<p><b>${a}</b>${b}</p>`).join('')}</div>`).join('');
 $('sides').innerHTML=[4,5,6,7].map((b,i)=>{const l=[];for(let g=2;g<11;g++)for(let k=0;k<1<<g-2;k++){const n=(b<<g-2)+k;if(N[n])l.push(n)}return`<div style="--c:${col[i]}"><h3>${['Newman','Paris','Stettenbenz','Wagner'][i]} side</h3>${l.map(n=>`<button data-per="${n}">${N[n][0]} ${N[n][1]}<small>${rel(n)}</small></button>`).join('')}</div>`}).join('');
 // rooms
-const ROOMS=['tree','album','papers','fun','roads','know'],RN=['the family tree','the photographs','the records','fun facts','the map','how we know'];
+const ROOMS=['tree','album','films','papers','fun','roads','know'],RN=['the family tree','the photographs','the films','the records','fun facts','the map','how we know'];
 // the whole tree: drag, pinch, scroll wheel and buttons all move one viewBox
 const TV=(()=>{const F=$('ft'),W=$('ftw'),svg=F.querySelector('svg'),X0=-LM,Y0=0,FW=TW*LW+LM,FH=TH,P=new Map();let v={x:X0,y:Y0,w:FW},raf=0,moved=0,g=null;
  const ar=()=>F.clientHeight/Math.max(1,F.clientWidth),fitW=()=>Math.max(FW,FH/ar())*1.03,ppu=()=>F.clientWidth/v.w;
@@ -574,6 +579,7 @@ const TV=(()=>{const F=$('ft'),W=$('ftw'),svg=F.querySelector('svg'),X0=-LM,Y0=0
 function room(){const h=location.hash.slice(1),i=ROOMS.indexOf(h);document.body.classList.toggle('in',i>=0);ROOMS.forEach(x=>$(x).classList.toggle('here',x==h));$('rooms').querySelectorAll('a').forEach(a=>a.getAttribute('href')=='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));$('site').classList.remove('open');$('mb').setAttribute('aria-expanded',false);scrollTo(0,0);if(i>=0)$('nx').textContent=i<ROOMS.length-1?'Next: '+RN[i+1]:'Back to the front page';if(h=='tree'){climb(0);TV.home()}else TV.big(false)}
 $('nx').onclick=()=>{const i=ROOMS.indexOf(location.hash.slice(1));location.hash=ROOMS[i+1]||'home'};$('mb').onclick=()=>$('mb').setAttribute('aria-expanded',$('site').classList.toggle('open'));
 typo(document.body);addEventListener('hashchange',room);document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a){e.preventDefault();if(location.hash==a.getAttribute('href'))room();else location.hash=a.getAttribute('href')}});room();
+document.querySelectorAll('.films video').forEach(v=>v.addEventListener('play',()=>document.querySelectorAll('.films video').forEach(o=>o!=v&&o.pause())));addEventListener('hashchange',()=>document.querySelectorAll('.films video').forEach(o=>o.pause()));
 requestAnimationFrame(loop);
 }
 </script></body></html>
